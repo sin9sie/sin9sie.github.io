@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻花豆视频高清_麻花豆视频高清在线观看_麻花豆视频高清播放体验</title>
+<meta name="description" content="麻花豆视频高清提供清晰流畅的在线视频播放体验，涵盖热门剧集、短视频与纪录片内容，支持多端同步观看与智能推荐。">
+<meta name="keywords" content="麻花豆视频高清,视频高清播放,高清剧集,短视频">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="麻花豆视频高清_麻花豆视频高清在线观看">
+<meta property="og:description" content="麻花豆视频高清平台，画质清晰、加载迅速，提供多种内容分类与个性化推荐。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#ff5a1f;
+  --brand-deep:#c93d0a;
+  --brand-soft:#ffe8dc;
+  --ink:#1d2430;
+  --ink-2:#48546a;
+  --line:#e3e8ef;
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --ok:#12a150;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(29,36,48,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #ff9a6b;outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.45rem;
+}
+.logo-dot{width:12px;height:12px;border-radius:4px;background:var(--brand);display:inline-block}
+.nav{margin-left:auto;display:flex;gap:.2rem;list-style:none;padding:0}
+.nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;text-decoration:none;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;color:var(--ink);
+}
+.search-box{display:flex;gap:.4rem;margin-left:.6rem}
+.search-box input{
+  width:160px;padding:.5rem .7rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.9rem;background:var(--card);
+}
+.search-box button{
+  background:var(--brand);color:#fff;border:none;border-radius:10px;padding:.5rem .85rem;
+  font-weight:600;font-size:.9rem;
+}
+.search-box button:hover{background:var(--brand-deep)}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#fff6f1 0%,#ffe9dd 40%,#f4f7ff 100%);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.55rem);line-height:1.28;margin:.2rem 0 .8rem}
+.hero p{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.2rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.tag{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .8rem;font-size:.85rem;color:var(--ink-2);
+}
+.cta-row{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:11px;font-weight:700;
+  border:1px solid transparent;text-decoration:none;font-size:.95rem;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#f2cbbb}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.hero-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:1.1rem;margin-top:-1.5rem;position:relative;z-index:2;
+}
+.stat{text-align:center}
+.stat b{display:block;font-size:1.45rem;color:var(--brand-deep)}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:3rem 0}
+.sec-head{max-width:760px;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .5rem;line-height:1.35}
+.sec-head p{color:var(--ink-2);margin:0}
+.eyebrow{
+  display:inline-block;color:var(--brand-deep);font-weight:700;font-size:.82rem;
+  letter-spacing:1.5px;text-transform:uppercase;margin-bottom:.35rem;
+}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f3c9b6}
+.card-media{position:relative}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(255,90,31,.94);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:7px;
+}
+.badge.alt{background:rgba(29,36,48,.82)}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin:0 0 .45rem;font-size:1.05rem;line-height:1.45}
+.card-body p{margin:0 0 .9rem;color:var(--ink-2);font-size:.92rem;flex:1}
+.card-meta{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.82rem;color:#7b869a}
+.card-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.32rem .68rem;
+  font-size:.8rem;color:var(--ink-2);font-weight:600;
+}
+.mini:hover{background:var(--brand-soft);color:var(--brand-deep);border-color:#f0c5b3}
+.mini.liked{background:#ffe8dc;color:var(--brand-deep);border-color:#f0b295}
+.mini.saved{background:#e6f6ee;color:var(--ok);border-color:#b6e3cb}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;color:var(--ink-2);font-weight:600;
+}
+.chip:hover{background:var(--brand-soft)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* feature list */
+.feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;list-style:none;padding:0;margin:0}
+.feature-list li{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  transition:box-shadow .2s ease,border-color .2s ease;
+}
+.feature-list li:hover{box-shadow:var(--shadow);border-color:#f3c9b6}
+.feature-list h3{margin:0 0 .4rem;font-size:1.02rem}
+.feature-list p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* article */
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;box-shadow:var(--shadow);
+}
+.article-card h3{margin-top:0}
+.article-card p{color:var(--ink-2);font-size:.95rem}
+.article-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.toast-holder{position:relative}
+
+/* faq */
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1.05rem;margin-bottom:.7rem;
+}
+details[open]{border-color:#f0c5b3;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;color:var(--ink);
+  list-style:none;
+}
+summary::-webkit-details-marker{display:none}
+summary::before{
+  content:"＋";color:var(--brand);font-weight:700;margin-right:.5rem;
+}
+details[open] summary::before{content:"－"}
+details p{margin:.75rem 0 .2rem;color:var(--ink-2);font-size:.93rem}
+
+/* footer */
+.site-footer{
+  background:#1b2230;color:#c8d1e0;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem}
+.site-footer h4{color:#fff;margin:0 0 .6rem;font-size:.98rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.35rem;font-size:.9rem}
+.site-footer a{color:#c8d1e0}
+.site-footer a:hover{color:#ffb191}
+.footer-bottom{
+  border-top:1px solid #2c3648;margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+  font-size:.85rem;color:#8f9bb0;
+}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1d2430;color:#fff;padding:.65rem 1.1rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,26,38,.55);display:none;z-index:90;
+  align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:480px;width:100%;padding:1.5rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.28);
+}
+.modal h3{margin:0 0 .6rem}
+.modal p{color:var(--ink-2);font-size:.93rem}
+.modal-close{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.4rem .9rem;
+  font-weight:600;font-size:.88rem;color:var(--ink-2);
+}
+.modal-close:hover{background:var(--brand-soft)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.5rem .9rem 1rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem}
+  .search-box{width:100%;margin:.5rem 0 0}
+  .search-box input{flex:1;width:auto}
+  .header-bar{flex-wrap:wrap;position:relative;padding-bottom:.8rem}
+  .grid-3,.grid-2,.feature-list{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr);margin-top:1rem}
+  .hero{padding:2.2rem 0 2rem}
+  section{padding:2.2rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top"><span class="logo-dot" aria-hidden="true"></span>麻花豆视频高清</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav" id="mainNav">
+        <li><a href="#featured">精选内容</a></li>
+        <li><a href="#categories">频道分类</a></li>
+        <li><a href="#experience">播放体验</a></li>
+        <li><a href="#guides">内容解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="search-box" role="search">
+      <input type="search" id="searchInput" placeholder="搜索片单或专题" aria-label="站内搜索">
+      <button id="searchBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">清晰画质 · 流畅播放</span>
+      <h1>麻花豆视频高清，把每一帧画面都看得清楚</h1>
+      <p>麻花豆视频高清专注于提供稳定、清晰、低延迟的在线视频播放服务。无论是热门剧集、精选短剧，还是纪实内容，都可以在手机、平板与电脑之间自由切换观看，画质自动适配当前网络，让观看过程更省心。</p>
+      <div class="tag-row">
+        <span class="tag">自适应码率</span>
+        <span class="tag">多端同步</span>
+        <span class="tag">智能推荐</span>
+        <span class="tag">无广告干扰</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#featured">查看精选片单</a>
+        <a class="btn btn-ghost" href="#guides">阅读内容解析</a>
+      </div>
+    </div>
+    <figure class="hero-media" style="margin:0">
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="麻花豆视频高清在大屏设备上播放高清影视画面" loading="eager" width="900" height="675">
+    </figure>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="stats" aria-label="平台数据概览">
+    <div class="stat"><b>1080P</b><span>标准高清画质</span></div>
+    <div class="stat"><b>4K</b><span>部分片源支持</span></div>
+    <div class="stat"><b>8.6万+</b><span>累计收录片源</span></div>
+    <div class="stat"><b>3秒</b><span>平均起播时间</span></div>
+  </div>
+</div>
+
+<section id="featured">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">精选内容</span>
+      <h2>本周麻花豆视频高清热门片单</h2>
+      <p>我们按照题材、时长与观看热度整理了近期表现突出的内容，所有条目均以高清源为主，支持收藏与点赞，方便你随时回到上次未看完的片段。</p>
+    </div>
+
+    <div class="filter-bar" id="filterBar" role="tablist" aria-label="内容标签筛选">
+      <button class="chip active" data-tag="all" type="button">全部</button>
+      <button class="chip" data-tag="drama" type="button">剧集</button>
+      <button class="chip" data-tag="short" type="button">短剧</button>
+      <button class="chip" data-tag="doc" type="button">纪实</button>
+      <button class="chip" data-tag="variety" type="button">综艺</button>
+    </div>
+
+    <div class="grid grid-3" id="cardGrid">
+
+      <article class="card" data-tag="drama" data-title="云端来信 城市情感剧">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="麻花豆视频高清剧集《云端来信》的城市夜景剧照" loading="lazy" width="800" height="500">
+          <span class="badge">剧集 · 高清</span>
+        </div>
+        <div class="card-body">
+          <h3>云端来信：城市里的十段重逢</h3>
+          <p>以书信为线索串联十个都市故事，镜头语言克制细腻，夜景与调色层次明显，非常适合在大屏上以高清模式观看。</p>
+          <div class="card-meta"><span>共12集</span><span>·</span><span>1080P</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="1286" type="button">赞 1286</button>
+            <button class="mini save" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="short" data-title="三分钟厨房 短剧合集">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="麻花豆视频高清短剧《三分钟厨房》的美食特写画面" loading="lazy" width="800" height="500">
+          <span class="badge alt">短剧 · 竖屏</span>
+        </div>
+        <div class="card-body">
+          <h3>三分钟厨房：一菜一故事的轻短剧</h3>
+          <p>每集聚焦一道家常菜背后的生活片段，节奏轻快，适合通勤与碎片时间观看，竖屏构图在手机上更贴合视觉习惯。</p>
+          <div class="card-meta"><span>更新至40集</span><span>·</span><span>竖屏</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="864" type="button">赞 864</button>
+            <button class="mini save" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="doc" data-title="海岸线纪事 纪录片">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="麻花豆视频高清纪实片《海岸线纪事》的海岸航拍画面" loading="lazy" width="800" height="500">
+          <span class="badge">纪实 · 4K</span>
+        </div>
+        <div class="card-body">
+          <h3>海岸线纪事：潮汐之间的日常</h3>
+          <p>跟拍沿海小镇的渔民与手艺人，大量自然光拍摄，海天层次丰富，是检验屏幕色彩还原与高清解码能力的好选择。</p>
+          <div class="card-meta"><span>共6集</span><span>·</span><span>4K</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="642" type="button">赞 642</button>
+            <button class="mini save" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="variety" data-title="周末调色盘 综艺">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="麻花豆视频高清综艺《周末调色盘》的舞台灯光现场" loading="lazy" width="800" height="500">
+          <span class="badge alt">综艺 · 演唱会</span>
+        </div>
+        <div class="card-body">
+          <h3>周末调色盘：音乐人的幕后现场</h3>
+          <p>走进排练室与舞台后台，记录创作到演出的完整过程，灯光与音轨处理到位，适合使用耳机与高清模式沉浸观看。</p>
+          <div class="card-meta"><span>共10期</span><span>·</span><span>1080P</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="935" type="button">赞 935</button>
+            <button class="mini save" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="drama" data-title="旧巷回声 年代剧">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=800&q=70" alt="麻花豆视频高清年代剧《旧巷回声》的老街场景" loading="lazy" width="800" height="500">
+          <span class="badge">剧集 · 年代</span>
+        </div>
+        <div class="card-body">
+          <h3>旧巷回声：一条街的三代人</h3>
+          <p>把叙事放在一条不断改造的老街上，人物关系清晰，年代质感通过服化道细节呈现，高清源下纹理更易辨认。</p>
+          <div class="card-meta"><span>共24集</span><span>·</span><span>1080P</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="1108" type="button">赞 1108</button>
+            <button class="mini save" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="short" data-title="午休五分钟 轻短剧">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="麻花豆视频高清轻短剧《午休五分钟》的办公桌场景" loading="lazy" width="800" height="500">
+          <span class="badge alt">短剧 · 竖屏</span>
+        </div>
+        <div class="card-body">
+          <h3>午休五分钟：通勤族的松弛时刻</h3>
+          <p>每集不超过五分钟，围绕午休、地铁与小店展开，剪辑干净利落，加载速度快，碎片时间观看几乎不用等待。</p>
+          <div class="card-meta"><span>更新至56集</span><span>·</span><span>竖屏</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="721" type="button">赞 721</button>
+            <button class="mini save" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p id="emptyTip" style="display:none;color:var(--ink-2)">没有找到匹配的内容，换个关键词或标签试试吧。</p>
+  </div>
+</section>
+
+<section id="categories" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">频道分类</span>
+      <h2>按观看场景组织的麻花豆视频高清频道</h2>
+      <p>不同场景对画质、时长与操作方式的要求并不相同。我们把内容按使用习惯重新归类，帮助你在最短时间里找到合适的那一部。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=70" alt="麻花豆视频高清客厅大屏观看场景示意" loading="lazy" width="800" height="500">
+        </div>
+        <div class="card-body">
+          <h3>客厅大屏频道</h3>
+          <p>面向投屏与电视端，优先呈现长剧集与纪实内容，画面比例与字幕尺寸针对远距离观看做过调整，高清码率稳定输出。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=70" alt="麻花豆视频高清手机端竖屏观看场景示意" loading="lazy" width="800" height="500">
+        </div>
+        <div class="card-body">
+          <h3>手机竖屏频道</h3>
+          <p>为单手操作设计，竖向内容自动铺满屏幕，滑动手势切换上下集，弱网环境下自动降到更省流量的档位但仍保持清晰。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="麻花豆视频高清平板多设备同步观看场景示意" loading="lazy" width="800" height="500">
+        </div>
+        <div class="card-body">
+          <h3>平板多端频道</h3>
+          <p>手机、平板与电脑之间记录观看进度，换设备继续播放不断点；共享片单让家人之间也能互相推荐与收藏。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">播放体验</span>
+      <h2>为什么麻花豆视频高清更耐看</h2>
+      <p>清晰只是起点。真正的观看体验，取决于解码效率、网络适应、界面干扰与内容组织方式的配合。</p>
+    </div>
+    <ul class="feature-list">
+      <li>
+        <h3>自适应码率，弱网也顺畅</h3>
+        <p>播放器会根据当前带宽在多个清晰度档位间平滑切换，缓冲不足时优先保障播放连续，网络恢复后自动回到高清档位，避免频繁手动调整。</p>
+      </li>
+      <li>
+        <h3>解码效率与功耗平衡</h3>
+        <p>针对移动设备优化硬解路径，长时间观看时减少发热与掉电；在相同清晰度下，解码占用更低，切换片集响应也更快。</p>
+      </li>
+      <li>
+        <h3>干净的播放界面</h3>
+        <p>关键操作集中在底部与手势区，字幕、倍速、画质开关都能一键触及。界面元素可自动隐藏，让画面本身成为主体。</p>
+      </li>
+      <li>
+        <h3>进度记忆与断点续播</h3>
+        <p>退出后再次进入会自动回到上次位置，剧集类内容还会提示下一集是否已更新，通勤途中看一半的内容回家可以接着看。</p>
+      </li>
+      <li>
+        <h3>片单与标签化推荐</h3>
+        <p>系统根据观看时长与完播率调整推荐权重，让标签更贴近真实兴趣；你也可以手动收藏，把想看的条目放进自己的清单。</p>
+      </li>
+      <li>
+        <h3>多语言字幕与字体可调</h3>
+        <p>支持字幕大小、背景透明度与位置调整，夜景画面下也能保持可读性，方便不同视力条件的用户使用。</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="guides" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">内容解析</span>
+      <h2>关于麻花豆视频高清的观察与讨论</h2>
+      <p>我们从内容结构、观看习惯与技术实现三个角度整理了一些值得参考的观察，帮助用户判断哪些内容更适合高清观看。</p>
+    </div>
+
+    <div class="grid grid-2">
+      <article class="article-card">
+        <h3>什么样的内容更值得开高清</h3>
+        <p>并非所有内容都能从高分辨率中获得明显收益。自然光拍摄的纪实、城市夜景、美食特写与舞台演出，通常包含大量细密纹理与渐变层次，在高清源下更容易看出差别。相反，以对白和固定机位为主的内容，清晰度提升带来的感受相对有限，此时更省流量的档位反而更实用。</p>
+        <p>在实践中，先看画面信息密度，再决定清晰度档位，是一个不容易出错的经验。麻花豆视频高清的自动档位也遵循类似逻辑，优先保证画面稳定与起播速度。</p>
+        <div class="article-actions">
+          <button class="mini like" data-count="318" type="button">赞 318</button>
+          <button class="mini copy" type="button">复制链接</button>
+          <button class="mini share" type="button">分享</button>
+        </div>
+      </article>
+
+      <article class="article-card">
+        <h3>竖屏短剧的构图与节奏</h3>
+        <p>竖屏内容在信息密度上要求更高，镜头通常更近，人物动作与台词节奏也更紧凑。优秀的竖屏短剧会在前几秒内交代清楚场景与人物关系，并在结尾留出自然的过渡，让观众愿意继续看下去。</p>
+        <p>对创作者而言，竖屏不是简单地把横屏裁切，而是重新设计景别与视线方向。麻花豆视频高清在移动端的播放界面会为竖屏内容保留更大的净画面区域，减少遮挡。</p>
+        <div class="article-actions">
+          <button class="mini like" data-count="245" type="button">赞 245</button>
+          <button class="mini copy" type="button">复制链接</button>
+          <button class="mini share" type="button">分享</button>
+        </div>
+      </article>
+
+      <article class="article-card">
+        <h3>家庭共享观看中的设备协同</h3>
+        <p>当一台设备负责大屏输出、另一台负责搜索与控制时，体验的关键在于状态同步。片单、收藏与进度能否及时一致，直接决定了一家人是否愿意继续使用同一种观看方式。</p>
+        <p>麻花豆视频高清把收藏状态与观看进度作为共享数据，换设备后不需要重新查找位置，这对半小时以上的长内容尤其友好。</p>
+        <div class="article-actions">
+          <button class="mini like" data-count="196" type="button">赞 196</button>
+          <button class="mini copy" type="button">复制链接</button>
+          <button class="mini share" type="button">分享</button>
+        </div>
+      </article>
+
+      <article class="article-card">
+        <h3>碎片时间的观看策略</h3>
+        <p>通勤、排队与午休的时长并不稳定，因此短剧与单元式内容在同一时间段内往往比连续剧更容易被接受。把不同时长的内容放在同一个入口里，并允许按集数、时长筛选，可以显著降低选择成本。</p>
+        <p>配合高清模式下的快速起播，碎片时间里的观看几乎不需要等待，看到一半被打断也能在下次进入时准确续播。</p>
+        <div class="article-actions">
+          <button class="mini like" data-count="152" type="button">赞 152</button>
+          <button class="mini copy" type="button">复制链接</button>
+          <button class="mini share" type="button">分享</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">常见问答</span>
+      <h2>关于麻花豆视频高清的常见问题</h2>
+      <p>以下问题来自日常使用中的高频咨询，点击标题即可展开查看说明。</p>
+    </div>
+
+    <details>
+      <summary>麻花豆视频高清需要登录才能观看吗？</summary>
+      <p>大部分公开内容可以直接浏览与播放，收藏、点赞与观看进度同步需要在设备上开启记录功能后才会被保存。使用多个设备时建议保持一致，以便续播位置准确。</p>
+    </details>
+
+    <details>
+      <summary>高清档位和普通档位有什么区别？</summary>
+      <p>高清档位主要提升画面分辨率与细节还原度，在自然光场景、夜景与快速运动画面中差异更明显；普通档位更省流量，适合移动网络环境或长时间后台播放。</p>
+    </details>
+
+    <details>
+      <summary>为什么会自动降低清晰度？</summary>
+      <p>当检测到网络抖动或带宽不足时，播放器会主动切换到较低码率以减少缓冲。网络恢复后，高清晰度档位会重新可用，你也可以在播放界面手动切回。</p>
+    </details>
+
+    <details>
+      <summary>收藏的内容会在其他设备显示吗？</summary>
+      <p>开启同步后，收藏标签与观看进度会在登录设备间保持一致。若出现不同步，可退出重新进入以触发一次数据校对。</p>
+    </details>
+
+    <details>
+      <summary>竖屏短剧和横屏剧集如何切换？</summary>
+      <p>系统会根据内容方向自动匹配播放界面，竖屏内容默认铺满显示；如需在横屏设备上观看竖屏内容，播放器会保留完整画面并适配两侧留白。</p>
+    </details>
+
+    <details>
+      <summary>如何把喜欢的内容推荐给朋友？</summary>
+      <p>在内容卡片或文章下方的分享按钮中生成链接，复制后发给朋友即可。部分分享方式在移动端会直接调起系统分享面板。</p>
+    </details>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>麻花豆视频高清</h4>
+        <p style="font-size:.9rem;line-height:1.8">专注清晰流畅的在线视频播放体验，覆盖剧集、短剧、纪实与综艺内容，支持多端同步观看与智能推荐。内容持续更新，片单持续整理。</p>
+      </div>
+      <div>
+        <h4>热门入口</h4>
+        <ul>
+          <li><a href="#featured">精选片单</a></li>
+          <li><a href="#categories">频道分类</a></li>
+          <li><a href="#experience">播放体验</a></li>
+          <li><a href="#guides">内容解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观看建议</h4>
+        <ul>
+          <li><a href="#faq">高清档位说明</a></li>
+          <li><a href="#faq">续播与进度同步</a></li>
+          <li><a href="#faq">竖屏内容观看</a></li>
+          <li><a href="#faq">分享与推荐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#guides">内容编辑说明</a></li>
+          <li><a href="#featured">最新更新</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 麻花豆视频高清 · 页面内容仅作展示说明</span>
+      <span>高清播放 · 多端同步 · 智能推荐</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalBody">内容链接已准备就绪，你可以复制后发送给朋友，一起观看麻花豆视频高清内容。</p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '关闭' : '菜单';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  }
+
+  /* 点赞计数 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini.like');
+    if(!btn) return;
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    if(btn.classList.contains('liked')){
+      btn.classList.remove('liked');
+      btn.textContent = '赞 ' + (base);
+    } else {
+      btn.classList.add('liked');
+      btn.textContent = '已赞 ' + (base + 1);
+    }
+  });
+
+  /* 收藏状态切换 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini.save');
+    if(!btn) return;
+    if(btn.classList.contains('saved')){
+      btn.classList.remove('saved');
+      btn.textContent = '收藏';
+    } else {
+      btn.classList.add('saved');
+      btn.textContent = '已收藏';
+    }
+  });
+
+  /* 复制链接 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini.copy');
+    if(!btn) return;
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('链接已复制：' + url);
+    }
+  });
+
+  /* 分享提示弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini.share');
+    if(!btn) return;
+    modalBody.textContent = '你也可以把这条麻花豆视频高清内容加入自己的片单，下次打开时直接从收藏入口进入。';
+    modalMask.classList.add('show');
+  });
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) modalMask.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modalMask.classList.remove('show'); });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  function applyFilter(tag){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (tag === 'all') || (card.getAttribute('data-tag') === tag);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.getAttribute('data-tag'));
+    });
+  });
+
+  /* 搜索前端过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var match = !kw || title.toLowerCase().indexOf(kw) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+    if(kw){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      showToast(visible ? '找到 ' + visible + ' 条相关内容' : '没有找到相关内容');
+    } else {
+      applyFilter('all');
+      chips[0].classList.add('active');
+      showToast('已显示全部内容');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ doSearch(); } });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "麻花豆视频高清",
+  "url": "https://example.com/",
+  "inLanguage": "zh-CN",
+  "description": "麻花豆视频高清提供清晰流畅的在线视频播放体验，涵盖热门剧集、短视频与纪录片内容，支持多端同步观看与智能推荐。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "麻花豆视频高清",
+  "url": "https://example.com/",
+  "slogan": "清晰画质，流畅播放",
+  "foundingDate": "2021-05-18",
+  "areaServed": "CN"
+}
+</script>
+</body>
+  </html>
